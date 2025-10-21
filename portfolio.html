@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+	<title>Портфолио</title>
+	<meta charset="UTF-8">
+	<meta name="format-detection" content="telephone=no">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css?_v=20250509191139">
+	<link rel="stylesheet" href="css/style.css">
+	<link rel="shortcut icon" href="favicon.ico">
+	<!-- <meta name="robots" content="noindex, nofollow"> -->
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+	<div class="wrapper">
+		<header class="header fix-block header-scroll">
+			<div class="header__container">
+				<!-- пк -->
+				<div class="header-pc">
+					<div class="header-pc__top">
+						<nav class="header-pc__memu-first">
+							<ul>
+								<li><a href="portfolio.html">Портфолио</a></li>
+								<li><a href="reviews.html">Отзывы</a></li>
+								<li><a href="questions.html">FAQ</a></li>
+								<li><a href="documents.html">Документы</a></li>
+								<li><a href="contacts.html">Контакты</a></li>
+							</ul>
+						</nav>
+						<div class="header-pc__logo-social">
+							<a href="home.html" class="logo">
+								<img src="img/logo_header.svg" alt="logo">
+							</a>
+							<div class="header-pc__contacts">
+								<a href="tel:89006466565" class="header-pc__phone">8 900 646-65-65</a>
+								<div class="header-pc__social">
+									<a href="javascript:void(0)" class="header-pc__item-social">
+										<img src="img/icon/tg.svg" alt="telegram">
+									</a>
+									<a href="javascript:void(0)" class="header-pc__item-social">
+										<img src="img/icon/vk.svg" alt="vk">
+									</a>
+									<a href="javascript:void(0)" class="header-pc__item-social">
+										<img src="img/icon/wa.svg" alt="whatsapp">
+									</a>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="header-pc__bottom">
+						<nav class="header-pc__memu-second">
+							<ul>
+								<li><a href="catering.html">Услуги кейтеринга</a></li>
+								<li><a href="platforms.html">Наши площадки</a></li>
+								<li><a href="javascript:void(0)">Доставка</a></li>
+								<li><a href="about.html">О компании</a></li>
+								<li><a href="events.html">Ближайшие события</a></li>
+							</ul>
+						</nav>
+						<a href="javascript:void(0)" class="booking-header">
+							<span>Календарь бронирования</span>
+						</a>
+					</div>
+				</div>
+			</div>
+			<!-- пк- end -->
+			<!-- mobile -->
+			<div class="header-mobile">
+				<div class="header-mobile__container">
+					<div class="header-mobile__top">
+						<div class="header-mobile__header">
+							<a href="home.html" class="logo">
+								<img src="img/logo_header.svg" alt="logo">
+							</a>
+							<a href="javascript:void(0)" class="booking-header booking-header_border">
+								<span>Забронировать</span>
+							</a>
+							<button type="button" class="icon-menu"><span></span></button>
+						</div>
+						<div class="header-mobile__menu menu">
+							<div class="menu__body">
+								<nav class="menu__nav">
+									<ul class="menu__list">
+										<li class="menu__item"><a href="portfolio.html">Портфолио</a></li>
+										<li class="menu__item"><a href="reviews.html">Отзывы</a></li>
+										<li class="menu__item"><a href="questions.html">FAQ</a></li>
+										<li class="menu__item"><a href="documents.html">Документы</a></li>
+										<li class="menu__item"><a href="contacts.html">Контакты</a></li>
+										<li class="menu__item"><a href="catering.html">Услуги кейтеринга</a></li>
+										<li class="menu__item"><a href="platforms.html">Наши площадки</a></li>
+										<li class="menu__item"><a href="javascript:void(0)">Доставка</a></li>
+										<li class="menu__item"><a href="about.html">О компании</a></li>
+										<li class="menu__item"><a href="events.html">Ближайшие события</a></li>
+									</ul>
+								</nav>
+								<div class="header-mobile__contacts">
+									<a href="tel:89006466565" class="header-mobile__phone">8 900 646-65-65</a>
+									<div class="header-mobile__social">
+										<a href="javascript:void(0)" class="header-mobile__item-social">
+											<img src="img/icon/tg.svg" alt="telegram">
+										</a>
+										<a href="javascript:void(0)" class="header-mobile__item-social">
+											<img src="img/icon/vk.svg" alt="vk">
+										</a>
+										<a href="javascript:void(0)" class="header-mobile__item-social">
+											<img src="img/icon/wa.svg" alt="whatsapp">
+										</a>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<!-- mobile- end -->
+		</header>
+		<!-- хлебные крошки -->
+		<div class="crumbs">
+			<div class="crumbs__container">
+				<a href="home.html">Главная</a>
+				<span>Портфолио</span>
+			</div>
+		</div>
+		<!-- хлебные крошки - end -->
+		<main class="portfolio-all">
+			<!-- Портфолио -->
+			<section class="portfolio padding-0-120">
+				<div class="portfolio__container">
+					<div class="portfolio__title-btns-row title-btns-row">
+						<div class="title">
+							<h1>Портфолио</h1>
+						</div>
+						<form action="#" class="dropdowns-row">
+							<div class="dropdown">
+								<input class="select__input" type="hidden" name="formats">
+								<button type="button" class="dropdown__button">Все форматы</button>
+								<ul class="dropdown__list" style="display: none;">
+									<li class="dropdown__list-item" data-value="item-1">Все форматы</li>
+									<li class="dropdown__list-item" data-value="item-2">Услуги</li>
+									<li class="dropdown__list-item" data-value="item-3">Форматы обслуживания</li>
+								</ul>
+							</div>
+							<div class="dropdown">
+								<input class="select__input" type="hidden" name="platforms">
+								<button type="button" class="dropdown__button">Все площадки</button>
+								<ul class="dropdown__list" style="display: none;">
+									<li class="dropdown__list-item" data-value="item-1">Все площадки</li>
+									<li class="dropdown__list-item" data-value="item-2">Банкетный зал «Вятка»</li>
+									<li class="dropdown__list-item" data-value="item-3">Лофт-пространство STUDIO 101</li>
+									<li class="dropdown__list-item" data-value="item-4">Парк холл «МЫ ЖЕ НА ТЫ»</li>
+									<li class="dropdown__list-item" data-value="item-5">Event–hall Global вкус</li>
+								</ul>
+							</div>
+						</form>
+					</div>
+					<div class="portfolio__row">
+						<article class="card">
+							<div class="card__image -ibg">
+								<picture>
+									<source srcset="img/portfolio/card_1.webp" type="image/webp"><img
+										src="img/portfolio/card_1.jpg" alt="Корпоратив" loading="lazy">
+								</picture>
+							</div>
+							<a href="portfolio_page.html" class="card__body">
+								<div class="card__text">
+									<b>Корпоратив</b>
+									<div class="card__title title-h4">
+										<h3>Банкетный зал «Вятка»</h3>
+									</div>
+									<div class="card__info">
+										<span>18 декабря 2023,</span>
+										<span>STUDIO 101</span>
+									</div>
+								</div>
+								<div class="card__sticker">
+									<span>200 гостей</span>
+								</div>
+							</a>
+						</article>
+						<article class="card">
+							<div class="card__video-wrapper video-wrapper">
+								<video class="video-content" poster="img/portfolio/card_2.jpg">
+									<source src="img/video/horizontal_video_360p.mp4" type="video/mp4">
+								</video>
+								<button class="btn-play"></button>
+							</div>
+							<a href="portfolio_page.html" class="card__body">
+								<div class="card__text">
+									<b>Детские дни рождения и праздники</b>
+									<div class="card__title title-h4">
+										<h3>День рождения в ГЛОБАЛ ВКУС event-hall</h3>
+									</div>
+									<div class="card__info">
+										<span>16 декабря 2023,<br></span>
+										<span>Event–hall Global вкус</span>
+									</div>
+								</div>
+								<div class="card__sticker">
+									<span>50 гостей</span>
+								</div>
+							</a>
+						</article>
+						<article class="card">
+							<div class="card__image -ibg">
+								<picture>
+									<source srcset="img/portfolio/card_3.webp" type="image/webp"><img
+										src="img/portfolio/card_3.jpg" alt="Кейтеринг" loading="lazy">
+								</picture>
+							</div>
+							<a href="portfolio_page.html" class="card__body">
+								<div class="card__text">
+									<b>Кейтеринг или выездное обслуживание</b>
+									<div class="card__title title-h4">
+										<h3>Презентация жилого комплекса в эко-стиле</h3>
+									</div>
+									<div class="card__info">
+										<span>16 декабря 2023,<br></span>
+										<span>ГЛОБАЛ ВКУС event-hall</span>
+									</div>
+								</div>
+								<div class="card__sticker">
+									<span>300 гостей</span>
+								</div>
+							</a>
+						</article>
+						<article class="card">
+							<div class="card__image -ibg">
+								<picture>
+									<source srcset="img/portfolio/card_4.webp" type="image/webp"><img
+										src="img/portfolio/card_4.jpg" alt="Корпоратив" loading="lazy">
+								</picture>
+							</div>
+							<a href="portfolio_page.html" class="card__body">
+								<div class="card__text">
+									<b>Корпоратив</b>
+									<div class="card__title title-h4">
+										<h3>Юбилей организации. Вечеринка в STUDIO 101</h3>
+									</div>
+									<div class="card__info">
+										<span>16 декабря 2023,</span>
+										<span>STUDIO 101</span>
+									</div>
+								</div>
+								<div class="card__sticker">
+									<span>150 гостей</span>
+								</div>
+							</a>
+						</article>
+						<article class="card">
+							<div class="card__video-wrapper video-wrapper">
+								<video class="video-content" poster="img/portfolio/card_2.jpg">
+									<source src="img/video/horizontal_video_360p.mp4" type="video/mp4">
+								</video>
+								<button class="btn-play"></button>
+							</div>
+							<a href="portfolio_page.html" class="card__body">
+								<div class="card__text">
+									<b>Корпоратив</b>
+									<div class="card__title title-h4">
+										<h3>Банкетный зал «Вятка»</h3>
+									</div>
+									<div class="card__info">
+										<span>18 декабря 2023,</span>
+										<span>Event–hall Global вкус</span>
+									</div>
+								</div>
+								<div class="card__sticker">
+									<span>200 гостей</span>
+								</div>
+							</a>
+						</article>
+						<article class="card">
+							<div class="card__image -ibg">
+								<picture>
+									<source srcset="img/portfolio/card_4.webp" type="image/webp"><img
+										src="img/portfolio/card_4.jpg" alt="Кейтеринг" loading="lazy">
+								</picture>
+							</div>
+							<a href="portfolio_page.html" class="card__body">
+								<div class="card__text">
+									<b>Кейтеринг или выездное обслуживание</b>
+									<div class="card__title title-h4">
+										<h3>Презентация жилого комплекса в эко-стиле</h3>
+									</div>
+									<div class="card__info">
+										<span>16 декабря 2023,</span>
+										<span>ГЛОБАЛ ВКУС event-hall</span>
+									</div>
+								</div>
+								<div class="card__sticker">
+									<span>50 гостей</span>
+								</div>
+							</a>
+						</article>
+						<article class="card">
+							<div class="card__video-wrapper video-wrapper">
+								<video class="video-content" poster="img/portfolio/card_2.jpg">
+									<source src="img/video/horizontal_video_360p.mp4" type="video/mp4">
+								</video>
+								<button class="btn-play"></button>
+							</div>
+							<a href="portfolio_page.html" class="card__body">
+								<div class="card__text">
+									<b>Детские дни рождения и праздники</b>
+									<div class="card__title title-h4">
+										<h3>День рождения в ГЛОБАЛ ВКУС event-hall</h3>
+									</div>
+									<div class="card__info">
+										<span>16 декабря 2023,<br></span>
+										<span>Event–hall Global вкус</span>
+									</div>
+								</div>
+								<div class="card__sticker">
+									<span>300 гостей</span>
+								</div>
+							</a>
+						</article>
+						<article class="card">
+							<div class="card__image -ibg">
+								<picture>
+									<source srcset="img/portfolio/card_4.webp" type="image/webp"><img
+										src="img/portfolio/card_4.jpg" alt="Кейтеринг" loading="lazy">
+								</picture>
+							</div>
+							<a href="portfolio_page.html" class="card__body">
+								<div class="card__text">
+									<b>Кейтеринг или выездное обслуживание</b>
+									<div class="card__title title-h4">
+										<h3>Презентация жилого комплекса в эко-стиле</h3>
+									</div>
+									<div class="card__info">
+										<span>16 декабря 2023,</span>
+										<span>Event–hall Global вкус</span>
+									</div>
+								</div>
+								<div class="card__sticker">
+									<span>150 гостей</span>
+								</div>
+							</a>
+						</article>
+					</div>
+				</div>
+			</section>
+			<!-- Портфолио -end -->
+		</main>
+		<footer class="footer">
+			<div class="footer__container">
+				<div class="footer__row">
+					<div class="footer__left">
+						<a href="home.html" class="footer__logo">
+							<img src="img/logo.svg" alt="logo" loading="lazy">
+						</a>
+						<div class="footer__subtitle">
+							<p>Предлагаем выездное обслуживание ресторанного качества для мероприятий различного уровня и
+								бюджета</p>
+						</div>
+					</div>
+					<div class="footer__right">
+						<div class="footer__menu">
+							<ul class="footer__list">
+								<li class="footer__item"><a href="catering.html">Услуги кейтеринга</a></li>
+								<li class="footer__item"><a href="platforms.html">Наши площадки</a></li>
+								<li class="footer__item"><a href="javascript:void(0)">Доставка</a></li>
+								<li class="footer__item"><a href="about.html">О компании</a></li>
+								<li class="footer__item"><a href="events.html">Ближайшие события</a></li>
+							</ul>
+							<ul class="footer__list">
+								<li class="footer__item"><a href="brief.html">Календарь бронирования</a></li>
+								<li class="footer__item"><a href="portfolio.html">Портфолио</a></li>
+								<li class="footer__item"><a href="reviews.html">Отзывы</a></li>
+								<li class="footer__item"><a href="questions.html">FAQ</a></li>
+								<li class="footer__item"><a href="documents.html">Докуенты</a></li>
+								<li class="footer__item"><a href="contacts.html">Контакты</a></li>
+							</ul>
+						</div>
+						<div class="footer__info">
+							<a href="tel:89006466565" class="footer__phone">8 900 646-65-65</a>
+							<div class="footer__buttons">
+								<a href="#" class="footer__button button button_padding-fz button_transparent">Оставить
+									заявку</a>
+								<a href="#" class="footer__button button button_padding-fz">Заказать торт</a>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="footer__bottom">
+					<div class="footer__copyright-policy">
+						<div class="footer__copyright">© Банкетная служба «Глобус», 2024</div>
+						<a href="privacy_policy.html" class="footer__policy">Политика конфиденциальности</a>
+					</div>
+					<div class="footer__social">
+						<a href="#" class="footer__btn-social">
+							<img src="img/icon/tg.svg" alt="tg" loading="lazy">
+						</a>
+						<a href="#" class="footer__btn-social">
+							<img src="img/icon/vk.svg" alt="vk" loading="lazy">
+						</a>
+					</div>
+				</div>
+			</div>
+		</footer>
+	</div>
+	<!-- popup на кнопку галерея изображения -->
+	<div class="popup popup-gallery" data-popup="popup-gallery-image">
+		<div class="popup-gallery__content">
+			<button data-close type="button" class="popup-gallery__close btn-close"></button>
+			<!-- Оболочка слайдера -->
+			<div class="popup-gallery__slider swiper">
+				<!-- Двигающееся часть слайдера -->
+				<div class="popup-gallery__swiper-wrapper swiper-wrapper">
+					<!-- Слайд -->
+					<div class="popup-gallery__slide swiper-slide">
+						<picture>
+							<source srcset="img/vyatka/photo_1.webp" type="image/webp"><img src="img/vyatka/photo_1.jpg"
+								alt="photo">
+						</picture>
+					</div>
+					<div class="popup-gallery__slide swiper-slide">
+						<picture>
+							<source srcset="img/vyatka/photo_2.webp" type="image/webp"><img src="img/vyatka/photo_2.jpg"
+								alt="photo">
+						</picture>
+					</div>
+					<div class="popup-gallery__slide swiper-slide">
+						<picture>
+							<source srcset="img/vyatka/photo_3.webp" type="image/webp"><img src="img/vyatka/photo_3.jpg"
+								alt="photo">
+						</picture>
+					</div>
+					<div class="popup-gallery__slide swiper-slide">
+						<picture>
+							<source srcset="img/vyatka/photo_3.webp" type="image/webp"><img src="img/vyatka/photo_3.jpg"
+								alt="photo">
+						</picture>
+					</div>
+					<div class="popup-gallery__slide swiper-slide">
+						<picture>
+							<source srcset="img/vyatka/photo_3.webp" type="image/webp"><img src="img/vyatka/photo_3.jpg"
+								alt="photo">
+						</picture>
+					</div>
+					<div class="popup-gallery__slide swiper-slide">
+						<picture>
+							<source srcset="img/vyatka/photo_3.webp" type="image/webp"><img src="img/vyatka/photo_3.jpg"
+								alt="photo">
+						</picture>
+					</div>
+					<div class="popup-gallery__slide swiper-slide">
+						<picture>
+							<source srcset="img/vyatka/photo_3.webp" type="image/webp"><img src="img/vyatka/photo_3.jpg"
+								alt="photo">
+						</picture>
+					</div>
+					<div class="popup-gallery__slide swiper-slide">
+						<picture>
+							<source srcset="img/vyatka/photo_3.webp" type="image/webp"><img src="img/vyatka/photo_3.jpg"
+								alt="photo">
+						</picture>
+					</div>
+					<div class="popup-gallery__slide swiper-slide">
+						<picture>
+							<source srcset="img/vyatka/photo_3.webp" type="image/webp"><img src="img/vyatka/photo_3.jpg"
+								alt="photo">
+						</picture>
+					</div>
+				</div>
+			</div>
+			<!-- Если нужна навигация (влево/вправо) -->
+			<button type="button" class="popup-gallery-prev swiper-button-prev"></button>
+			<button type="button" class="popup-gallery-next swiper-button-next"></button>
+			<div class="popup-gallery-thumbs">
+				<!-- Оболочка слайдера -->
+				<div class="popup-gallery-thumbs__slider swiper">
+					<!-- Двигающееся часть слайдера -->
+					<div class="popup-gallery-thumbs__swiper-wrapper swiper-wrapper">
+						<!-- Слайд -->
+						<div class="popup-gallery-thumbs__slide swiper-slide">
+							<picture>
+								<source srcset="img/vyatka/photo_1.webp" type="image/webp"><img src="img/vyatka/photo_1.jpg"
+									alt="photo">
+							</picture>
+						</div>
+						<div class="popup-gallery-thumbs__slide swiper-slide">
+							<picture>
+								<source srcset="img/vyatka/photo_2.webp" type="image/webp"><img src="img/vyatka/photo_2.jpg"
+									alt="photo">
+							</picture>
+						</div>
+						<div class="popup-gallery-thumbs__slide swiper-slide">
+							<picture>
+								<source srcset="img/vyatka/photo_3.webp" type="image/webp"><img src="img/vyatka/photo_3.jpg"
+									alt="photo">
+							</picture>
+						</div>
+						<div class="popup-gallery-thumbs__slide swiper-slide">
+							<picture>
+								<source srcset="img/vyatka/photo_3.webp" type="image/webp"><img src="img/vyatka/photo_3.jpg"
+									alt="photo">
+							</picture>
+						</div>
+						<div class="popup-gallery-thumbs__slide swiper-slide">
+							<picture>
+								<source srcset="img/vyatka/photo_3.webp" type="image/webp"><img src="img/vyatka/photo_3.jpg"
+									alt="photo">
+							</picture>
+						</div>
+						<div class="popup-gallery-thumbs__slide swiper-slide">
+							<picture>
+								<source srcset="img/vyatka/photo_3.webp" type="image/webp"><img src="img/vyatka/photo_3.jpg"
+									alt="photo">
+							</picture>
+						</div>
+						<div class="popup-gallery-thumbs__slide swiper-slide">
+							<picture>
+								<source srcset="img/vyatka/photo_3.webp" type="image/webp"><img src="img/vyatka/photo_3.jpg"
+									alt="photo">
+							</picture>
+						</div>
+						<div class="popup-gallery-thumbs__slide swiper-slide">
+							<picture>
+								<source srcset="img/vyatka/photo_3.webp" type="image/webp"><img src="img/vyatka/photo_3.jpg"
+									alt="photo">
+							</picture>
+						</div>
+						<div class="popup-gallery-thumbs__slide swiper-slide">
+							<picture>
+								<source srcset="img/vyatka/photo_3.webp" type="image/webp"><img src="img/vyatka/photo_3.jpg"
+									alt="photo">
+							</picture>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- popup на кнопку галерея изображения - end -->
+
+	<!-- popup на кнопку галерея видео -->
+	<div class="popup popup-gallery popup-gallery_video" data-popup="popup-gallery-video">
+		<div class="popup-gallery__content">
+			<button id="video-close" data-close type="button" class="popup-gallery__close btn-close"></button>
+			<!-- Оболочка слайдера -->
+			<div class="popup-gallery__slider-video swiper">
+				<!-- Двигающееся часть слайдера -->
+				<div class="popup-gallery__swiper-wrapper swiper-wrapper">
+					<!-- Слайд -->
+					<div class="popup-gallery__slide swiper-slide">
+						<div class="popup-gallery__video-wrapper">
+							<div class="video-wrapper">
+								<video class="video-content" poster="img/common/video_poster.jpg">
+									<source src="img/video/vertical_video_360p.mp4" type="video/mp4">
+								</video>
+								<button class="btn-play btn-play_black"></button>
+							</div>
+						</div>
+					</div>
+					<div class="popup-gallery__slide swiper-slide">
+						<div class="popup-gallery__video-wrapper">
+							<div class="video-wrapper">
+								<video class="video-content" poster="img/common/video_poster.jpg">
+									<source src="img/video/vertical_video_360p.mp4" type="video/mp4">
+								</video>
+								<button class="btn-play btn-play_black"></button>
+							</div>
+						</div>
+					</div>
+					<div class="popup-gallery__slide swiper-slide">
+						<div class="popup-gallery__video-wrapper">
+							<div class="video-wrapper">
+								<video class="video-content" poster="img/common/video_poster.jpg">
+									<source src="img/video/vertical_video_360p.mp4" type="video/mp4">
+								</video>
+								<button class="btn-play btn-play_black"></button>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<!-- Если нужна навигация (влево/вправо) -->
+			<button type="button" class="popup-gallery-video-prev swiper-button-prev"></button>
+			<button type="button" class="popup-gallery-video-next swiper-button-next"></button>
+			<div class="popup-gallery-thumbs">
+				<!-- Оболочка слайдера -->
+				<div class="popup-gallery-thumbs__slider-video swiper">
+					<!-- Двигающееся часть слайдера -->
+					<div class="popup-gallery-thumbs__swiper-wrapper swiper-wrapper">
+						<!-- Слайд -->
+						<div class="popup-gallery-thumbs__slide swiper-slide">
+							<div class="gallery-thumbs-icon"></div>
+							<picture>
+								<source srcset="img/common/video_thumbs.webp" type="image/webp"><img
+									src="img/common/video_thumbs.jpg" alt="photo">
+							</picture>
+						</div>
+						<div class="popup-gallery-thumbs__slide swiper-slide">
+							<div class="gallery-thumbs-icon"></div>
+							<picture>
+								<source srcset="img/common/video_thumbs.webp" type="image/webp"><img
+									src="img/common/video_thumbs.jpg" alt="photo">
+							</picture>
+						</div>
+						<div class="popup-gallery-thumbs__slide swiper-slide">
+							<div class="gallery-thumbs-icon"></div>
+							<picture>
+								<source srcset="img/common/video_thumbs.webp" type="image/webp"><img
+									src="img/common/video_thumbs.jpg" alt="photo">
+							</picture>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- popup на кнопку галерея видео - end -->
+	<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js?_v=20250509191139"></script>
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+	<script src="js/dropdown.js"></script>
+	<script src="js/app.js"></script>
+</body>
+
+</html>
